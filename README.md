@@ -30,11 +30,12 @@ A simple Java Swing GUI project for offering and booking campus carpool rides.
 
 ## Run in Eclipse
 
-1. Extract the ZIP file.
-2. Open Eclipse and choose **File > Import > Existing Projects into Workspace** (or create a Java project and copy the `src` folder).
-3. Make sure the source folder is named `src`.
-4. Open `src/main/Main.java`.
-5. Run it as a Java Application.
+1. Click **Code > Download ZIP** on GitHub and extract the ZIP file.
+2. Open Eclipse and choose **File > New > Java Project**. Name it `DIU_RideMate`.
+3. Do not tick "Create module-info.java file", because it is already included.
+4. Copy everything inside the extracted `src` folder (packages and `module-info.java`) into the `src` folder of your new project.
+5. Open `src/main/Main.java`.
+6. Run it as a Java Application.
 
 ## Important note
 
